@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+@import "tailwindcss";
+/* your-main-css-file.css */
+
+tailwind.config= {
+  theme: {
+    screen: {
+      'xl':'1280', ;
+    }
+  };
+}
+
+@layer{
+    .sectionContainer{
+        @apply container max-w-[1300px] mx-auto py-5 px-5;
+    }
+}
+
+@theme {
+  --color-primary: #f53838;
+  --color-secondary: rgba(245, 56, 56, 0.35);
+  --color-heading: #0b132a;
+  --font-family: "Rubik", sans-serif;
+}
